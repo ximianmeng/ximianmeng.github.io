@@ -274,7 +274,7 @@ export default function HomePage() {
                 ximianmeng@gmail.com
               </a>
               <a
-                href="https://github.com/mengximian"
+                href="https://github.com/ximianmeng"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center rounded-full border border-border/70 bg-white/65 px-6 py-3 text-sm font-semibold text-text shadow-panel transition hover:border-accent/30 hover:bg-white/90 dark:bg-white/5 dark:hover:bg-white/10"
