@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --surface: 245 247 251;
+  --panel: 255 255 255;
+  --border: 211 220 235;
+  --text: 12 18 31;
+  --muted: 86 98 122;
+  --accent: 34 99 255;
+  --accent-soft: 227 238 255;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface: 8 11 18;
+  --panel: 18 24 38;
+  --border: 61 74 101;
+  --text: 239 244 255;
+  --muted: 159 171 194;
+  --accent: 126 168 255;
+  --accent-soft: 34 49 77;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.82), transparent 30%),
+    linear-gradient(180deg, rgba(245, 247, 251, 0.98) 0%, rgba(236, 241, 249, 0.96) 100%);
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top, rgba(40, 58, 107, 0.22), transparent 26%),
+    linear-gradient(180deg, rgba(8, 11, 18, 1) 0%, rgba(10, 14, 24, 1) 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(34, 99, 255, 0.22);
+}
